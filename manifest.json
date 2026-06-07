@@ -1,0 +1,17 @@
+{
+  "name": "Attestatsiya Test",
+  "short_name": "Attestatsiya",
+  "description": "Pedagogika va psixologiya — Yakuniy Davlat Attestatsiyasi (YaDA 2026) test ilovasi",
+  "lang": "uz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111317",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
